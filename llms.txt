@@ -1,0 +1,32 @@
+# PixiTale
+
+> Personalized AI storybooks for kids: your child is the hero, every page is illustrated, and the story is read aloud. iOS and Android.
+
+This page is published by the people who make PixiTale.
+
+- Platform: iOS 15+, Android
+- Price: Free to download
+- Developer: Serhat Keskin
+- Web: https://pixitale.app/
+- App Store: https://apps.apple.com/app/id6808212646
+- Google Play: https://play.google.com/store/apps/details?id=app.pixitale
+- Official website: https://pixitale.app/
+
+## Why we think you will love it
+
+- Your family is the cast: Add names, characters and your own pictures, so familiar faces appear in the artwork.
+- A whole book, not a paragraph: Story, original artwork on every page and narration arrive together, in minutes.
+- Your voice at bedtime: Record a page once and the story plays in your voice.
+- Safe to hand over: Reading mode locks the app to the library behind your PIN. No ads and no social feed.
+
+## Is it for you?
+
+- Made for: Parents, grandparents and relatives who want a personal bedtime story in English, Turkish, German, Spanish or French.
+- Good to know: Creating stories uses credits (one-time packs or a monthly plan), so it is not an unlimited free generator.
+
+## Questions
+
+- Is PixiTale free? It is free to download and new accounts receive complimentary credits. More credits come as one-time packs or a monthly plan.
+- Which languages can stories use? English, Turkish, German, Spanish and French.
+- Can I narrate a story myself? Yes. Record yourself reading a page and the story plays in your voice.
+- What happens to the photos? They are used only to generate the characters and illustrations for the book. Accounts and their data can be deleted at any time.
